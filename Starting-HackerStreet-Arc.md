@@ -1,5 +1,5 @@
 ```
-ssh rails@reminderhawk.com
+ssh -p 4444 apps@128.199.131.20
 cd ~/arc
 screen
 ```
