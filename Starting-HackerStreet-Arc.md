@@ -1,5 +1,5 @@
 ```
-ssh -p 4444 apps@128.199.131.20
+ssh -p 4444 apps@hackerstreet.in
 cd ~/arc
 screen
 ```
